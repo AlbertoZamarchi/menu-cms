@@ -1,16 +1,21 @@
+
 import { Navigate, Route, Routes } from 'react-router-dom';
+
 import { AdminLayout } from './components/admin-layout';
+
 import { CategoryPage } from './pages/categories/category-page';
 import { ProductPage } from './pages/products/product-page';
 import { SpotPage } from './pages/spots/spot-page';
 import { GuestCheckPage } from './pages/guest-checks/guest-check-page';
+import { KanbanPage } from './pages/kanban/kanban-page';
+
 import { Toaster } from 'sonner';
 
 function App() {
 
     return (
         <>
-            {/* Rotas do CMS */}
+            {/* Rotas do painel administrativo */}
             <Routes>
 
                 <Route path="/" element={<AdminLayout />}>
@@ -42,7 +47,7 @@ function App() {
 
                     <Route
                         path="kanban"
-                        element={<h1 className="text-2xl font-bold">Kanban de pedidos</h1>}
+                        element={<KanbanPage />}
                     />
 
                 </Route>
