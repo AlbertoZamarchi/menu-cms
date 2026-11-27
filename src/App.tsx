@@ -1,0 +1,59 @@
+
+import { Navigate, Route, Routes } from 'react-router-dom';
+import { AdminLayout } from './components/admin-layout';
+import { Toaster } from 'sonner';
+
+function App() {
+
+    return (
+        <>
+            {/* Rotas do painel administrativo */}
+            <Routes>
+
+                <Route path="/" element={<AdminLayout />}>
+
+                    <Route
+                        index
+                        element={<Navigate to="/categories" replace />}
+                    />
+
+                    <Route
+                        path="categories"
+                        element={<h1 className="text-2xl font-bold">Categorias</h1>}
+                    />
+
+                    <Route
+                        path="products"
+                        element={<h1 className="text-2xl font-bold">Produtos</h1>}
+                    />
+
+                    <Route
+                        path="spots"
+                        element={<h1 className="text-2xl font-bold">Mesas</h1>}
+                    />
+
+                    <Route
+                        path="guest-checks"
+                        element={<h1 className="text-2xl font-bold">Comandas</h1>}
+                    />
+
+                    <Route
+                        path="kanban"
+                        element={<h1 className="text-2xl font-bold">Kanban de pedidos</h1>}
+                    />
+
+                </Route>
+
+                <Route
+                    path="*"
+                    element={<Navigate to="/categories" replace />}
+                />
+
+            </Routes>
+
+            <Toaster position="top-right" richColors />
+        </>
+    );
+}
+
+export default App;
