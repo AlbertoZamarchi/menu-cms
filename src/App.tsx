@@ -1,13 +1,13 @@
-
 import { Navigate, Route, Routes } from 'react-router-dom';
 import { AdminLayout } from './components/admin-layout';
+import { CategoryPage } from './pages/categories/category-page';
 import { Toaster } from 'sonner';
 
 function App() {
 
     return (
         <>
-            {/* Rotas do painel administrativo */}
+            {/* Rotas do CMS */}
             <Routes>
 
                 <Route path="/" element={<AdminLayout />}>
@@ -19,7 +19,7 @@ function App() {
 
                     <Route
                         path="categories"
-                        element={<h1 className="text-2xl font-bold">Categorias</h1>}
+                        element={<CategoryPage />}
                     />
 
                     <Route
