@@ -3,6 +3,7 @@ import { AdminLayout } from './components/admin-layout';
 import { CategoryPage } from './pages/categories/category-page';
 import { ProductPage } from './pages/products/product-page';
 import { SpotPage } from './pages/spots/spot-page';
+import { GuestCheckPage } from './pages/guest-checks/guest-check-page';
 import { Toaster } from 'sonner';
 
 function App() {
@@ -36,7 +37,7 @@ function App() {
 
                     <Route
                         path="guest-checks"
-                        element={<h1 className="text-2xl font-bold">Comandas</h1>}
+                        element={<GuestCheckPage />}
                     />
 
                     <Route
