@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { AdminLayout } from './components/admin-layout';
 import { CategoryPage } from './pages/categories/category-page';
 import { ProductPage } from './pages/products/product-page';
+import { SpotPage } from './pages/spots/spot-page';
 import { Toaster } from 'sonner';
 
 function App() {
@@ -30,7 +31,7 @@ function App() {
 
                     <Route
                         path="spots"
-                        element={<h1 className="text-2xl font-bold">Mesas</h1>}
+                        element={<SpotPage />}
                     />
 
                     <Route
