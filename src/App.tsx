@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 import { AdminLayout } from './components/admin-layout';
 import { CategoryPage } from './pages/categories/category-page';
+import { ProductPage } from './pages/products/product-page';
 import { Toaster } from 'sonner';
 
 function App() {
@@ -24,7 +25,7 @@ function App() {
 
                     <Route
                         path="products"
-                        element={<h1 className="text-2xl font-bold">Produtos</h1>}
+                        element={<ProductPage />}
                     />
 
                     <Route
